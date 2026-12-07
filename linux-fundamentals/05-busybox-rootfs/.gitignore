@@ -1,0 +1,11 @@
+# Downloaded packages
+/*.deb
+
+# Extracted package contents
+/extracted/
+
+# Generated root filesystem
+/rootfs/
+
+# Standalone BusyBox executable
+/busybox
